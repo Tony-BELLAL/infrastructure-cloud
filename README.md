@@ -1,9 +1,7 @@
 # Infrastructure Cloud — Hébergement Web, Messagerie, Microsoft 365 & Sauvegardes
 
 ![Environnement](https://img.shields.io/badge/Environnement-Cloud%20%26%20M365-blue)
-
 ![Services](https://img.shields.io/badge/Services-Web%20%7C%20Mail%20%7C%20Entra%20ID-green)
-
 ![Statut](https://img.shields.io/badge/Statut-En%20production-brightgreen)
 
 ## 1. Présentation du Projet
